@@ -23,6 +23,6 @@ The runner reconstructs CSV ingestion, supplied fuel conversions and all eight m
 
 On POSIX shells, use `python3 -m venv .venv` and `.venv/bin/python`. Native Linux execution remains unverified; see [platform evidence](https://github.com/jeremylongworth-source/AgentSustain/blob/main/docs/platform-validation.md).
 
-For agent-host use, read the [skill-consumption guide](https://github.com/jeremylongworth-source/AgentSustain/blob/main/docs/skill-consumption-guide.md) and choose the relevant specialist. Repository presence does not prove automatic host installation or discovery. Keep real private evidence outside version control and use fictional examples in contributions.
+For agent-host use, read the [skill-consumption guide](https://github.com/jeremylongworth-source/AgentSustain/blob/main/docs/skill-consumption.md) and choose the relevant specialist. Repository presence does not prove automatic host installation or discovery. Keep real private evidence outside version control and use fictional examples in contributions.
 
 The separately prepared helper-preview archive uses `requirements.txt`; the full repository uses `requirements-dev.txt`. See [Preview scope](Preview-scope).
